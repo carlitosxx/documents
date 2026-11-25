@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eliminar cuenta | Qplaneta</title>
+  <meta name="description" content="Cómo solicitar la eliminación de tu cuenta y datos asociados en Qplaneta (Quantum Labs S.A.C.).">
+  <meta name="robots" content="index,follow">
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --ink: #1a1a1a;
+      --muted: #5c5a56;
+      --line: #d9d2c6;
+      --accent: #2f5d50;
+      --card: #fffdf9;
+      --max: 44rem;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse 80% 50% at 10% -10%, #e8efe9 0%, transparent 55%),
+        radial-gradient(ellipse 60% 40% at 100% 0%, #f0e8dc 0%, transparent 50%),
+        var(--bg);
+      font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: 1.05rem;
+      line-height: 1.65;
+    }
+
+    a { color: var(--accent); }
+
+    .wrap {
+      width: min(100% - 2rem, var(--max));
+      margin: 0 auto;
+      padding: 2.5rem 0 4rem;
+    }
+
+    header.doc-head {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .brand {
+      font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin: 0 0 0.75rem;
+    }
+
+    h1 {
+      font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+      font-size: clamp(1.55rem, 4vw, 2.1rem);
+      line-height: 1.2;
+      margin: 0 0 0.75rem;
+      font-weight: 700;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    .meta span { display: inline-block; margin-right: 0.85rem; }
+
+    .lead {
+      color: var(--muted);
+      margin: 0 0 1.5rem;
+    }
+
+    nav.toc {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1.1rem 1.2rem 1.25rem;
+      margin: 1.5rem 0 2rem;
+    }
+
+    nav.toc h2 {
+      font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+      font-size: 0.95rem;
+      margin: 0 0 0.7rem;
+      letter-spacing: 0.02em;
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    nav.toc a {
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+
+    section {
+      margin: 0 0 1.75rem;
+      padding-top: 0.25rem;
+    }
+
+    h2 {
+      font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+      font-size: 1.15rem;
+      line-height: 1.35;
+      margin: 0 0 0.7rem;
+      scroll-margin-top: 1rem;
+    }
+
+    h3 {
+      font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+      font-size: 1.02rem;
+      line-height: 1.35;
+      margin: 1rem 0 0.55rem;
+      scroll-margin-top: 1rem;
+    }
+
+    p { margin: 0 0 0.85rem; }
+
+    ol, ul {
+      margin: 0 0 0.95rem;
+      padding-left: 1.25rem;
+    }
+
+    li { margin: 0.2rem 0; }
+
+    .note {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      margin: 0 0 1.25rem;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+      font-size: 0.85rem;
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="wrap">
+    <header class="doc-head">
+      <p class="brand">Qplaneta · Quantum Labs S.A.C.</p>
+      <h1>Eliminar cuenta y datos asociados</h1>
+      <p class="meta">
+        <span>Versión 1.0</span>
+        <span>Fecha: 25 de noviembre de 2026</span>
+      </p>
+      <p class="meta">Instrucciones para solicitar el cierre de cuenta en la aplicación Qplaneta</p>
+    </header>
+
+    <p class="lead">
+      Esta página describe cómo los usuarios de <strong>Qplaneta</strong> (desarrollada por
+      <strong>Quantum Labs S.A.C.</strong>) pueden solicitar la eliminación de su cuenta y de los
+      datos personales asociados, conforme a los requisitos de Google Play y a nuestra
+      <a href="politica-de-privacidad.html">Política de Privacidad</a>.
+    </p>
+
+    <nav class="toc" aria-label="Índice">
+      <h2>Índice</h2>
+      <ol>
+        <li><a href="#en-app">Eliminar la cuenta desde la app</a></li>
+        <li><a href="#por-email">Solicitar la eliminación por correo</a></li>
+        <li><a href="#que-se-elimina">Qué datos se eliminan</a></li>
+        <li><a href="#que-se-conserva">Qué datos pueden conservarse</a></li>
+        <li><a href="#plazos">Plazos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ol>
+    </nav>
+
+    <section id="en-app">
+      <h2>1. Eliminar la cuenta desde la app</h2>
+      <p>Si tienes acceso a la aplicación Qplaneta e iniciaste sesión:</p>
+      <ol>
+        <li>Abre la aplicación <strong>Qplaneta</strong>.</li>
+        <li>Ve a la pestaña <strong>Perfil</strong>.</li>
+        <li>Selecciona <strong>Eliminar cuenta</strong>.</li>
+        <li>Confirma la acción en el diálogo <strong>Eliminar definitivamente</strong>.</li>
+      </ol>
+      <div class="note">
+        <p style="margin-bottom:0">
+          La eliminación desde la app es permanente. Si tienes deudas de organizador pendientes,
+          o actividades/eventos publicados activos que deban resolverse primero, la app te
+          indicará el motivo y no completará el cierre hasta que se corrijan esas condiciones.
+        </p>
+      </div>
+    </section>
+
+    <section id="por-email">
+      <h2>2. Solicitar la eliminación por correo</h2>
+      <p>
+        Si no puedes usar la app (por ejemplo, desinstalaste Qplaneta o no tienes acceso al
+        dispositivo), puedes solicitar el cierre escribiendo a
+        <a href="mailto:soporte@qplaneta.com">soporte@qplaneta.com</a>.
+      </p>
+      <p>Incluye en el mensaje:</p>
+      <ul>
+        <li>Asunto: <strong>Solicitud de eliminación de cuenta — Qplaneta</strong></li>
+        <li>El correo electrónico con el que te registraste</li>
+        <li>Una breve confirmación de que deseas eliminar la cuenta y los datos asociados</li>
+      </ul>
+      <p>
+        Podremos pedirte información adicional razonable para verificar tu identidad antes de
+        procesar la solicitud.
+      </p>
+    </section>
+
+    <section id="que-se-elimina">
+      <h2>3. Qué datos se eliminan</h2>
+      <p>
+        Cuando la solicitud procede, Qplaneta elimina o anonimiza los datos ordinarios de cuenta
+        que ya no resulten necesarios, entre ellos:
+      </p>
+      <ul>
+        <li>Datos de cuenta y perfil (por ejemplo, correo de acceso, nombre visible, foto de perfil)</li>
+        <li>Sesiones e inicio de sesión activos</li>
+        <li>Preferencias e intereses asociados a la cuenta</li>
+        <li>Contenido de perfil y configuraciones personales que dependan de la cuenta</li>
+      </ul>
+      <p>
+        El detalle del tratamiento figura en la
+        <a href="politica-de-privacidad.html">Política de Privacidad</a>, apartados de conservación
+        y cierre de cuenta.
+      </p>
+    </section>
+
+    <section id="que-se-conserva">
+      <h2>4. Qué datos pueden conservarse</h2>
+      <p>
+        El cierre de la cuenta <strong>no implica</strong> la eliminación inmediata de información
+        que deba mantenerse por alguna de estas causas:
+      </p>
+      <ul>
+        <li>Una operación o pago pendiente</li>
+        <li>Una devolución en curso</li>
+        <li>Saldo a favor</li>
+        <li>Una liquidación con organizadores</li>
+        <li>Una controversia, reclamo o procedimiento pendiente</li>
+        <li>Una sanción o medida disciplinaria pendiente</li>
+        <li>Una obligación legal, tributaria o regulatoria</li>
+        <li>Una necesidad legítima de ejercicio o defensa de derechos</li>
+      </ul>
+      <p>
+        Finalizadas esas circunstancias, los datos se eliminan o anonimizan conforme a los
+        periodos previstos en la Política de Privacidad.
+      </p>
+    </section>
+
+    <section id="plazos">
+      <h2>5. Plazos</h2>
+      <ul>
+        <li>
+          <strong>Desde la app:</strong> cuando no existan bloqueos (deuda u hospedaje activo),
+          el cierre se procesa de inmediato al confirmar la eliminación.
+        </li>
+        <li>
+          <strong>Por correo:</strong> atenderemos la solicitud tras verificar tu identidad.
+        </li>
+        <li>
+          <strong>Datos ordinarios restantes:</strong> como regla, se eliminan o anonimizan en un
+          plazo máximo de <strong>treinta (30) días</strong> desde el cierre efectivo, salvo
+          retención justificada según el apartado anterior.
+        </li>
+      </ul>
+    </section>
+
+    <section id="contacto">
+      <h2>6. Contacto</h2>
+      <p><strong>Quantum Labs S.A.C.</strong> · <strong>Qplaneta</strong></p>
+      <p><strong>RUC:</strong> 20616497406</p>
+      <p><strong>Domicilio:</strong> Avenida Tupac Amaru 313 – Amarilis, Huánuco, Perú</p>
+      <p><strong>Correo:</strong> <a href="mailto:soporte@qplaneta.com">soporte@qplaneta.com</a></p>
+      <p>
+        Documentos relacionados:
+        <a href="politica-de-privacidad.html">Política de Privacidad</a> ·
+        <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Quantum Labs S.A.C. · Qplaneta
+    </footer>
+  </main>
+</body>
+</html>
