@@ -2,7 +2,7 @@
 DE QPLANETA
 Versión: 1.0
 Fecha: 5 de noviembre de 2026
-Entrada en vigencia: 13 de noviembre de 2026
+Entrada en vigencia: desde su publicación
 Tratamiento y protección de datos personales en Qplaneta
 Huánuco – Perú
 2026
@@ -20,8 +20,8 @@ ________________
 8. Información compartida con Organizadores
 9. Ubicación
 10. Menores de edad
-11. Entradas sujetas a beneficios para personas con discapacidad
-12. Decisiones automatizadas relacionadas con asistencia
+11. Tickets sujetos a beneficios para personas con discapacidad
+12. Decisiones automatizadas relacionadas con asistencia, cancelaciones y progresividad
 13. Destinatarios y transferencias internacionales
 14. Procesamiento de pagos
 15. Conservación de datos personales
@@ -36,7 +36,6 @@ Marco normativo de referencia
 ________________
 
 
-Esta versión incorpora las reglas de operaciones económicas, control de entradas y gestión del Saldo a favor efectivamente habilitadas en Qplaneta. Su vigencia comenzará con su publicación conforme al apartado 22.
 1. Responsable del tratamiento
 La plataforma digital Qplaneta es operada por:
 Quantum Labs S.A.C.
@@ -55,7 +54,7 @@ Esta Política informa a los Usuarios sobre el tratamiento de datos personales r
 * La existencia y consecuencias de determinadas decisiones automatizadas;
 * Las medidas generales de protección aplicables; y
 * Los derechos de los titulares y mecanismos para ejercerlos.
-Esta Política debe interpretarse conjuntamente con los Términos y Condiciones de Uso y las Normas de la Comunidad de Qplaneta.
+Esta Política debe interpretarse conjuntamente con los Términos y Condiciones de Uso de Qplaneta, incluido su Anexo I denominado Normas de la Comunidad y Régimen de Infracciones y Sanciones.
 3. Bancos de datos personales
 Quantum Labs S.A.C. identifica los siguientes bancos de datos personales vinculados con el funcionamiento de Qplaneta. Los códigos indicados son los declarados por el operador y se sujetan a su comprobación registral oficial.
 3.1. Usuarios de Qplaneta
@@ -96,16 +95,23 @@ Dependiendo del tipo de Organizador podrán tratarse:
 * Identificación del Responsable Económico;
 * Datos de cuenta de depósito; y
 * Documentación necesaria para verificar los requisitos correspondientes.
+El tratamiento de información correspondiente a los Organizadores dependerá de las facultades habilitadas para cada tipo de perfil.
+Los perfiles Persona y Comunidad estarán sujetos a los tratamientos necesarios para su identificación, verificación y gestión de Experiencias gratuitas.
+Los datos relacionados con la Habilitación Económica, identificación del Responsable Económico y medios de liquidación serán tratados respecto de los perfiles Negocio que soliciten comercializar Experiencias de pago mediante Qplaneta, en la medida necesaria para verificar sus requisitos y gestionar las operaciones correspondientes.
 4.4. Datos relacionados con Experiencias
 Podrán comprender:
 * Inscripciones en Actividades;
-* Compras de Entradas;
-* Tipo, categoría o zona de Entrada;
+* Compras y asignaciones de Tickets;
+* Tipo, categoría o zona de Ticket;
+* Identificador y estado de validez del Ticket.
+* Registros de validación del código QR, incluyendo la Experiencia, fecha y hora correspondientes.
+* Registro de asistencia en Actividades o de ingreso en Eventos, según corresponda.
 * Información asociada al acceso;
 * Confirmación de participación;
 * Cancelaciones;
 * Asistencia o inasistencia;
-* Historial de participación; y
+* Historial de participación;
+* Registro de participación satisfactoria y verificable en Experiencias; y
 * Información necesaria para gestionar una Actividad o Evento.
 4.5. Datos de operaciones económicas
 Podrán comprender:
@@ -114,10 +120,11 @@ Podrán comprender:
 * Estado de la operación;
 * Referencias de operación;
 * Devoluciones;
+* Cargos por cancelación y penalidades contractuales, cuando correspondan;
 * Saldo a favor; y
 * Liquidaciones a Organizadores.
 Para solicitudes de devolución externa o retiro, Qplaneta podrá tratar el nombre del titular del destino, banco, CCI, proveedor y número de monedero digital, información de autenticación y comprobación de titularidad, constancias limitadas aportadas por el Usuario y el resultado de la transferencia. Estos datos no se envían a la pasarela de pago mediante la integración descrita en el apartado 14.
-Durante la compra, Qplaneta también podrá registrar identificadores de operación, cantidad y categoría de entradas, fechas y horas de inicio y expiración de reservas temporales, confirmaciones, rechazos, cobros duplicados y conciliaciones, exclusivamente en la medida necesaria para controlar el aforo, prevenir cobros indebidos y atender devoluciones y controversias.
+Durante la compra, Qplaneta también podrá registrar identificadores de operación, cantidad y categoría de Tickets, fechas y horas de inicio y expiración de reservas temporales, confirmaciones, rechazos, cobros duplicados y conciliaciones, exclusivamente en la medida necesaria para controlar el aforo, prevenir cobros indebidos y atender devoluciones y controversias.
 4.6. Datos de Comunidad e interacción
 Podrán comprender:
 * Comunidades a las que pertenece el Usuario;
@@ -130,6 +137,7 @@ Podrán comprender:
 * Registro de Infracciones;
 * Advertencias; 
 * Restricciones y Sanciones;
+* Niveles de progresividad disciplinaria y sus reducciones
 * Solicitudes de revisión y sus decisiones.
 
 
@@ -155,7 +163,8 @@ Comprenden:
 4.8. Datos relacionados con notificaciones
 Qplaneta podrá tratar los identificadores técnicos y demás información estrictamente necesaria para enviar y gestionar notificaciones relacionadas con el servicio.
 4.9. Datos de soporte y atención
-Comprenden las consultas, solicitudes, comunicaciones, incidencias y demás información proporcionada mediante el Centro de Ayuda o los Canales de Atención.
+Comprenden las consultas, solicitudes, comunicaciones, incidencias y demás información proporcionada mediante el Centro de Ayuda o los Canales
+ de Atención.
 4.10. Datos del Libro de Reclamaciones
 Comprenden los datos proporcionados mediante la Hoja de Reclamación y la información necesaria para registrar, gestionar, responder y dar seguimiento a la queja o reclamo correspondiente.
 El Libro de Reclamaciones puede requerir información adicional cuando ello resulte obligatorio conforme a la normativa de protección al consumidor.
@@ -170,21 +179,27 @@ Comprobar la correspondencia entre la información declarada y la documentación
 5.4. Gestionar perfiles e interacción social
 Permitir que los Usuarios se identifiquen e interactúen dentro de Qplaneta y mostrar la información definida como visible.
 5.5. Gestionar Organizadores
-Crear y administrar perfiles Persona, Comunidad y Negocio, verificar a sus responsables y gestionar los requisitos correspondientes para publicar Experiencias.
+Crear y administrar perfiles Persona, Comunidad y Negocio; verificar la identidad de sus responsables; gestionar las facultades de publicación correspondientes a cada tipo de perfil; y comprobar los requisitos aplicables a la creación de Actividades y Eventos.
+Los perfiles Persona podrán publicar únicamente Actividades gratuitas; los perfiles Comunidad, Actividades y Eventos gratuitos; y los perfiles Negocio, Actividades y Eventos gratuitos o de pago.
+La Habilitación Económica y las verificaciones relacionadas con la comercialización de Experiencias de pago mediante Qplaneta corresponderán exclusivamente a los perfiles Negocio.
 5.6. Gestionar Experiencias
 Permitir la creación, publicación, inscripción, adquisición, participación, acceso y demás operaciones relacionadas con Actividades y Eventos.
 5.7. Gestionar operaciones económicas
-Registrar compras, pagos, devoluciones, Saldo a favor y liquidaciones correspondientes a Organizadores.
+Registrar y gestionar compras, pagos, devoluciones, Saldo a favor y liquidaciones correspondientes a operaciones realizadas mediante Qplaneta, incluidas las liquidaciones a Organizadores terceros con perfil Negocio debidamente habilitados.
 Facilitar solicitudes manuales de retiro, guardar opcionalmente destinos financieros para futuros retiros, comprobar razonablemente su titularidad, autenticar solicitudes, prevenir transferencias duplicadas, registrar constancias y enviar comunicaciones sobre devoluciones pendientes y sus resultados. El guardado de un destino para reutilizarlo será facultativo y el Usuario podrá modificarlo o eliminarlo, sin perjuicio de registros transaccionales cuya conservación esté justificada.
-Gestionar el bloqueo temporal de entradas durante el proceso de compra, sus vencimientos, la confirmación de pagos mediante la pasarela de pago y el tratamiento de respuestas tardías o duplicadas, cuando dichas funciones se encuentren implementadas. Conservar evidencia técnica mínima y trazabilidad de los consentimientos y aceptaciones contractuales relacionados con las experiencias de pago.
-5.8. Gestionar asistencia
-Registrar confirmaciones, cancelaciones, asistencia e inasistencia y aplicar las reglas correspondientes previstas en las Normas de la Comunidad.
+Gestionar la reserva temporal de cupos para Tickets durante el proceso de compra, sus vencimientos, la confirmación de pagos mediante la pasarela de pago y el tratamiento de respuestas tardías o duplicadas, cuando dichas funciones se encuentren implementadas. Conservar evidencia técnica mínima y trazabilidad de los consentimientos y aceptaciones contractuales relacionados con las experiencias de pago.
+5.8. Gestionar la validación de Tickets, asistencia e ingreso
+Registrar y gestionar las inscripciones, confirmaciones, cancelaciones, asistencias e inasistencias de los Participantes, así como la validación de Tickets mediante sus códigos QR.
+En las Actividades, la validación realizada por el Organizador o su personal autorizado permitirá registrar la asistencia del Participante. En los Eventos, permitirá registrar el ingreso del Asistente.
+Los registros correspondientes podrán utilizarse para gestionar las condiciones de participación y acceso, verificar la utilización legítima de los Tickets, atender incidencias y aplicar, cuando corresponda, las reglas de progresividad y recuperación de niveles establecidas en el Anexo I de los Términos y Condiciones.
+El tratamiento de esta información estará limitado a las finalidades legítimas y condiciones informadas en la presente Política.
 5.9. Gestionar Comunidades y reputación
 Administrar Comunidades, calificaciones, comentarios, reseñas y sistemas de reputación.
 5.10. Facilitar el chat
 Permitir la comunicación entre el Organizador y los Usuarios participantes de una Experiencia.
 5.11. Aplicar las Normas de la Comunidad
-Gestionar reportes, incumplimientos de asistencia, infracciones de convivencia, cancelaciones imputables a Organizadores, falta de realización de Experiencias, medidas preventivas, advertencias, sanciones y solicitudes de revisión; comprobar la reiteración dentro de los periodos previamente informados; documentar las decisiones humanas exigidas por la política disciplinaria; y proteger los derechos de Usuarios, Organizadores y terceros afectados.
+Gestionar reportes, infracciones, medidas preventivas, advertencias, amonestaciones, suspensiones temporales, cancelaciones imputables a Organizadores, falta de realización de Experiencias, niveles de progresividad disciplinaria, recuperación de niveles por participación satisfactoria y solicitudes de revisión.
+Estos tratamientos se realizarán conforme al Anexo I de los Términos y Condiciones, con la finalidad de verificar el cumplimiento de las obligaciones contractuales, proteger la seguridad y convivencia de la comunidad, prevenir usos indebidos y garantizar los mecanismos de justificación y revisión correspondientes.
 5.12. Mantener la seguridad
 Prevenir, identificar y gestionar suplantaciones, accesos no autorizados, fraude, abuso de la Plataforma y otros riesgos de seguridad.
 5.13. Enviar comunicaciones operativas
@@ -231,8 +246,10 @@ La condición de Organizador no otorga acceso al historial completo del Usuario 
 Cuando un Usuario participe en una Experiencia, Qplaneta podrá poner a disposición del Organizador correspondiente la información necesaria para gestionar dicha Experiencia.
 Según corresponda, esta información podrá estar relacionada con:
 * Identidad visible del Usuario;
-* Participación o Entrada;
-* Tipo o categoría de Entrada;
+* Participación o Ticket;
+* Tipo o categoría de Ticket;
+* Estado de validez y utilización del Ticket.
+* Registro de asistencia a la Actividad o de ingreso al Evento correspondiente.
 * Estado de participación;
 * Asistencia; y
 * Información necesaria para gestionar legítimamente la Experiencia.
@@ -250,9 +267,9 @@ Como parte del funcionamiento ordinario de dicha participación, Qplaneta no sol
 Cuando resulte necesario comprobar edad, autorización, beneficio u otra condición de ingreso, dicha verificación será realizada directamente ante el Organizador o establecimiento.
 Excepcionalmente, un adulto puede proporcionar información relacionada con un menor al presentar una consulta, incidencia, queja o reclamo.
 En dichos supuestos, Qplaneta tratará únicamente la información necesaria para gestionar la solicitud y cumplir las obligaciones legales correspondientes.
-11. Entradas sujetas a beneficios para personas con discapacidad
-Cuando una Experiencia contemple Entradas sujetas a un beneficio legal aplicable a personas con discapacidad, el Organizador podrá identificarlas mediante el tipo o categoría de Entrada correspondiente.
-Qplaneta registra dicha información como una característica de la Entrada y de la operación realizada.
+11. Tickets sujetos a beneficios para personas con discapacidad
+Cuando una Experiencia contemple Tickets sujetas a un beneficio legal aplicable a personas con discapacidad, el Organizador podrá identificarlas mediante el tipo o categoría de Ticket correspondiente.
+Qplaneta registra dicha información como una característica del Ticket y de la operación realizada.
 Qplaneta no crea a partir de ello un perfil de discapacidad del Usuario ni solicita para esta finalidad:
 * Carné CONADIS;
 * Certificado de discapacidad;
@@ -260,13 +277,17 @@ Qplaneta no crea a partir de ello un perfil de discapacidad del Usuario ni solic
 * Grado o tipo de discapacidad; ni
 * Documentación equivalente destinada a acreditar dicha condición.
 La acreditación del derecho al beneficio, cuando corresponda, se realizará directamente ante el Organizador o establecimiento al momento del ingreso.
-La categoría de Entrada no será utilizada por Qplaneta para elaborar perfiles relativos a la salud de los Usuarios.
-12. Decisiones automatizadas relacionadas con asistencia
-Determinadas reglas relacionadas con la participación de Usuarios en Actividades gratuitas pueden aplicarse automáticamente conforme a las Normas de la Comunidad y Política de Infracciones y Sanciones. Para ello se utilizan registros objetivos de inscripción, confirmación, cancelación, asistencia, inasistencia y reiteración dentro del periodo definido en dicha política.
-Según la escala previamente informada, estos registros podrán producir advertencias y suspensiones temporales. Cuando la escala contemple una posible expulsión permanente, el sistema podrá identificar el supuesto y remitirlo a evaluación, pero ninguna expulsión o baneo definitivo será aplicado de forma automática: requerirá revisión y decisión humana documentada.
-Las infracciones atribuidas a Organizadores por cancelaciones injustificadas o falta de realización sin aviso oportuno también requerirán evaluación humana antes de cualquier sanción definitiva. Para tal finalidad podrán utilizarse los registros de la Experiencia y las comunicaciones y evidencias razonablemente relacionadas con los hechos; no se presumirá que una queja o reporte constituye prueba suficiente.
-El Usuario podrá solicitar una revisión individual mediante el Centro de Ayuda o escribiendo a soporte@qplaneta.com. Qplaneta evaluará la solicitud y podrá mantener, modificar, reducir o dejar sin efecto la medida conforme a las circunstancias y las reglas aplicables. La presentación de la solicitud no suspenderá automáticamente una medida temporal válidamente aplicada.
-Este tratamiento no tiene por finalidad inferir condiciones de salud, situación económica, personalidad u otros atributos ajenos a las reglas objetivas de asistencia y cumplimiento.
+La categoría de Ticket no será utilizada por Qplaneta para elaborar perfiles relativos a la salud de los Usuarios.
+12. Decisiones automatizadas relacionadas con asistencia, cancelaciones y progresividad
+Qplaneta podrá utilizar registros objetivos del sistema para identificar incumplimientos relacionados con confirmaciones, cancelaciones, asistencias e inasistencias en Actividades gratuitas, así como cancelaciones voluntarias reiteradas de Actividades de pago.
+También podrá registrar y verificar las Experiencias satisfactoriamente completadas por Participantes y Organizadores, con la finalidad de aplicar las reglas de reducción de niveles de progresividad previstas en el numeral 10 del Anexo I de los Términos y Condiciones.
+Para estas finalidades podrán utilizarse registros de inscripción, compra, cancelación, confirmación, validación de Tickets mediante códigos QR, asistencia acreditada en Actividades, ingreso registrado en Eventos, ejecución de Experiencias, antecedentes disciplinarios válidos y solicitudes de revisión.
+Conforme a las escalas previamente informadas, el sistema podrá identificar supuestos de infracción, determinar niveles de progresividad y aplicar las medidas que puedan gestionarse automáticamente de manera válida, respetando los mecanismos de información, justificación y revisión correspondientes.
+Las expulsiones permanentes, así como las sanciones graves o definitivas que requieran evaluación individual, no serán adoptadas mediante decisiones exclusivamente automatizadas y estarán sujetas a evaluación humana previa.
+Las infracciones atribuidas a Organizadores por cancelaciones injustificadas o falta de realización de Experiencias sin aviso oportuno requerirán evaluación humana antes de imponer medidas disciplinarias definitivas.
+El Usuario podrá solicitar aclaración, presentar justificaciones o cuestionar las medidas adoptadas mediante el Centro de Ayuda o escribiendo a soporte@qplaneta.com.
+Qplaneta evaluará las solicitudes y podrá mantener, modificar, reducir o dejar sin efecto las medidas conforme a los hechos acreditados y las disposiciones aplicables. La presentación de una solicitud de revisión no suspenderá automáticamente las medidas temporales válidamente aplicadas.
+Estos tratamientos no tienen por finalidad inferir condiciones relativas a la salud, situación económica, personalidad u otros atributos ajenos a las reglas objetivas de participación, seguridad y cumplimiento contractual.
 13. Destinatarios y transferencias internacionales
 Para determinadas funciones de Qplaneta, Quantum Labs S.A.C. utiliza proveedores que pueden recibir o tratar datos personales fuera del Perú.
 13.1. Plus Five Five, Inc. — Estados Unidos
@@ -280,7 +301,7 @@ Presta servicios relacionados con seguridad, disponibilidad y transmisión del t
 Interviene respecto de los bancos Usuarios de Qplaneta y Quejas y Reclamos.
 Quantum Labs S.A.C. aplicará a estos flujos transfronterizos las garantías y obligaciones que correspondan conforme a la legislación peruana de protección de datos personales.
 14. Procesamiento de pagos
-Qplaneta utiliza Taypi como proveedor especializado para facilitar operaciones de pago por las entradas comercializadas mediante la Plataforma.
+Qplaneta utiliza Taypi como proveedor especializado para facilitar operaciones de pago por los Tickets comercializados mediante la Plataforma.
 En la integración utilizada por Qplaneta, se transmite únicamente el importe necesario para iniciar la operación.
 Qplaneta no envía mediante dicha integración:
 * Nombre;
@@ -330,9 +351,13 @@ Cuando exista un procedimiento o controversia pendiente, podrá conservarse la i
 15.7. Operaciones económicas
 Los registros de compras, devoluciones, liquidaciones y demás documentación vinculada con obligaciones tributarias, contables o legales se conservarán durante los plazos establecidos por la normativa aplicable.
 Los destinos de retiro guardados voluntariamente se mantendrán mientras el Usuario conserve esa opción y sean necesarios para realizar retiros futuros; podrán ser eliminados o modificados por el Usuario. La eliminación de un destino guardado no implica la supresión de datos mínimos que deban conservarse respecto de transferencias anteriores, obligaciones legales o controversias. Las imágenes o capturas empleadas excepcionalmente para comprobar la titularidad se eliminarán cuando finalice su finalidad, salvo necesidad concreta de seguridad, controversia o conservación legal, y estarán accesibles únicamente a personal autorizado.
-15.8. Infracciones y seguridad
-Los registros relacionados con reportes, infracciones, cancelaciones atribuibles a Organizadores, faltas de realización, justificaciones, medidas preventivas, sanciones y revisiones se conservarán únicamente durante el tiempo razonablemente necesario para aplicar las Normas de la Comunidad, determinar reiteraciones, resolver impugnaciones, prevenir usos indebidos y ejercer o defender derechos.
-La escala disciplinaria considera, como regla, las infracciones de la misma clase cometidas. El registro podrá conservarse por más tiempo si existe una finalidad concreta de seguridad, una controversia, un procedimiento o una obligación legal que lo justifique. Cuando la información deje de ser necesaria, Qplaneta la eliminará o anonimizará conforme al procedimiento aplicable. El acceso a antecedentes disciplinarios estará restringido al personal autorizado.
+Los registros de emisión, estado y validación de Tickets, así como los registros de asistencia a Actividades e ingreso a Eventos, se conservarán durante los periodos necesarios para acreditar las operaciones, atender incidencias, resolver controversias y cumplir las obligaciones legales correspondientes. Una vez desaparecida la finalidad que justifique su conservación, se procederá a su eliminación o anonimización, salvo que exista una obligación legal o controversia pendiente que exija conservar información determinada.
+15.8. Infracciones, progresividad y seguridad
+Los registros relacionados con reportes, infracciones, advertencias, amonestaciones, suspensiones, cancelaciones atribuibles a Participantes u Organizadores, faltas de realización de Experiencias, justificaciones, medidas preventivas, niveles de progresividad, experiencias satisfactoriamente completadas y solicitudes de revisión se conservarán únicamente durante el periodo razonablemente necesario y legalmente justificado para las finalidades correspondientes.
+Su conservación podrá comprender la aplicación del régimen de infracciones y sanciones previsto en el Anexo I de los Términos y Condiciones, la determinación y reducción de niveles de progresividad, la resolución de controversias, la prevención de usos indebidos y el cumplimiento de obligaciones legales.
+La ausencia de un plazo fijo de reiteración no autoriza la conservación indefinida de los datos personales relacionados con antecedentes disciplinarios.
+Qplaneta evaluará periódicamente la necesidad de conservar estos registros y procederá a su eliminación, anonimización o conservación restringida cuando desaparezca la finalidad que justificó el tratamiento, salvo que exista una obligación legal, procedimiento o controversia pendiente que requiera su conservación adicional.
+El acceso a los antecedentes disciplinarios y a los registros de revisión estará restringido al personal autorizado.
 16. Seguridad de la información
 Quantum Labs S.A.C. adopta medidas técnicas, organizativas y legales destinadas a proteger los datos personales frente a:
 * Acceso no autorizado;
